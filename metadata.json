@@ -1,0 +1,6 @@
+{
+  "name": "CamaDesk — Daily Banking Target & Task Tracker",
+  "description": "Daily banking task tracker with drag-and-drop prioritization, target progress analytics, custom branch logo interface, and one-click WhatsApp report formatting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
